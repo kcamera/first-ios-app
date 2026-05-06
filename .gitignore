@@ -1,0 +1,23 @@
+# Xcode user data
+xcuserdata/
+*.xcuserdatad
+*.xcscmblueprint
+
+# Xcode workspace settings (local preferences)
+**/project.xcworkspace/
+
+# Build artifacts
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods / SPM
+Pods/
+.build/
+
+# OS files
+.DS_Store
+*.swp
+*~
